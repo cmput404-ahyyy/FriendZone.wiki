@@ -1,0 +1,1 @@
+![Initial Architecture ](https://github.com/cmput404-ahyyy/group-webproject/blob/master/Images/IMG_1910.JPG)
