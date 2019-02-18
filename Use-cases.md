@@ -70,3 +70,62 @@
 | **Flow** |  |
 | **Exceptions** |  |
 | **Related Artifacts** |US-5.4|
+
+Author social part 9
+	3.1. As an author, I want to pull in my github activity to my “stream”
+	3.2. As an author, I want to post posts to my “stream”
+	3.3. As an author, I want to delete my own posts.
+	3.4. As an author, I want to befriend local authors
+	3.5. As an author, I want to befriend remote authors
+	3.6. As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.
+	3.7. As an author, I want un-befriend local and remote authors
+	3.8. As an author, I want to be able to use my web-browser to manage my profile
+	3.9. As an author, I want to be able to use my web-browser to manage/author my posts
+
+##### Use Case 6: View my own posts
+|  Category | Description |
+|---|---|
+| **Participating Actors** | Author |
+| **Goal** | View all posts of an author itself |
+| **Trigger** | Click "my posts" button |
+| **PreCondition** | 1, author logined |
+| **PostCondition**| 2, all posts of the author are shown with edit buttons |
+| **Flow** | 1, Author clicks "my posts" button <br> 2, Server check authentication <br> 3, Server sends my post page to author |
+| **Exceptions** | Exception 2: Authenticate failed <br> 2.1 Server sends error page to user |
+| **Related Artifacts** | US-3.3 and more|
+
+##### Use Case 7: Delete my own posts
+|  Category | Description |
+|---|---|
+| **Participating Actors** | author |
+| **Goal** | One of my post is deleted from DB |
+| **Trigger** | Click "delete" button |
+| **PreCondition** | 1, author finishes Use case 6 successfully |
+| **PostCondition**| 1, show delete result page |
+| **Flow** | 1, Author click "Delete" button followed a post <br> 2, Server delete the requested post <br> 3, server sends result page to author |
+| **Exceptions** | Nothing |
+| **Related Artifacts** |US-3.3|
+
+##### Use Case 8: Photo Authentication
+|  Category | Description |
+|---|---|
+| **Participating Actors** | Author |
+| **Goal** | Check identity before loading photo |
+| **Trigger** | Click on an author's images |
+| **PreCondition** | 1, opened the page |
+| **PostCondition**| 1, Authenticate success and send photos |
+| **Flow** | 1, An author clicks on an image <br> 2, Server authenticate user <br> 3, Server sends photo to author |
+| **Exceptions** | Exception 2: Authentication fails <br> 2.1 Server sends no permission page to user |
+| **Related Artifacts** |US-3.6|
+
+##### Use Case 9: Manage My Profile
+|  Category | Description |
+|---|---|
+| **Participating Actors** | Author |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |  |
+| **Exceptions** |  |
+| **Related Artifacts** |US-5.1|
