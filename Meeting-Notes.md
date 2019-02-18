@@ -3,5 +3,5 @@ Apps :
 - Admin 
 
 UI : 
-- Yonael will make a mockup 
+- Abdul made a mockup 
 
